@@ -187,6 +187,6 @@
 **Руслан Шоймарданов**\
 QA Engineer / Тестировщик ПО
 
-[GitHub:](https://github.com/RusaSH)
-[Telegram:](https://t.me/rusa_sh)
-[LinkedIn:](https://www.linkedin.com/)
+[GitHub](https://github.com/RusaSH)
+[Telegram](https://t.me/rusa_sh)
+[LinkedIn](https://www.linkedin.com/)
